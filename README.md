@@ -1,5 +1,4 @@
 # Account API Library
-[![Build Status](https://travis-ci.org/gadelkareem/accountapi.svg)](https://travis-ci.org/gadelkareem/accountapi)
 
 Account API library for Form3 in Golang
 
